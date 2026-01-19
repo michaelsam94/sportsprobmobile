@@ -1,0 +1,12 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # Generate explicit toJson/fromJson methods
+          explicit_to_json: true
+          # Include if null in JSON
+          include_if_null: false
+          # Field rename strategy
+          field_rename: snake
+
